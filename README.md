@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey all, I'm PhantomBrown
 
-<!--
-**PhantomBrown/PhantomBrown** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · learning Greek
 
-Here are some ideas to get you started:
+**Things I build with:** R, C & Linux, TypeScript & Next.js, Rust, TypeScript, C#
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Loves robotics. A firm believer in good documentation.
+
+**Right now:** Learning Go and Swift; Exploring APIs; Building a static site generator.
+
+**On my radar:** web performance and type systems
+
+**Quick intro:** Hobbyist developer · Perl.
+
+**Fun fact:** I learned Git before I learned HTML.
+
+Feel free to reach out if something here resonates.
